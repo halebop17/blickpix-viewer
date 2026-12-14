@@ -3,17 +3,17 @@
     <channel>
         <title>BlickPix</title>
         <item>
-            <title>BlickPix 1.2.1</title>
-            <pubDate>Mon, 14 Dec 2026 04:03:05 +0000</pubDate>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+            <title>BlickPix 1.3.0</title>
+            <pubDate>Mon, 14 Dec 2026 04:28:41 +0000</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
 <ul>
-<li>Get a License now opens monokern.app.</li>
+<li>Bug fixes release.</li>
 </ul>
             ]]></description>
-            <enclosure url="https://github.com/halebop17/blickpix-viewer/releases/download/v1.2.1/BlickPix-1.2.1.dmg" type="application/octet-stream" sparkle:edSignature="FJdYHXKe3Btc6i+CGe+8fjE9egr5r8V2SzrkegLpHXfu18UASFlQq4vseARDNrPgTrMLs1YZYu+SrzLzjz3jAw==" length="9199831"/>
+            <enclosure url="https://github.com/halebop17/blickpix-viewer/releases/download/v1.3.0/BlickPix-1.3.0.dmg" type="application/octet-stream" sparkle:edSignature="eTj8LNYe4O885+YFy/tVQdGXBwjIPHgFU8/WRGj7iAWsVELOAGGycLbFUDkjZk9sqLOVO6GouDoLtrnQLGCsDQ==" length="9454727"/>
         </item>
     </channel>
 </rss>
