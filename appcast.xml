@@ -3,17 +3,17 @@
     <channel>
         <title>BlickPix</title>
         <item>
-            <title>BlickPix 1.3.0</title>
-            <pubDate>Mon, 14 Dec 2026 04:28:41 +0000</pubDate>
-            <sparkle:version>11</sparkle:version>
-            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <title>BlickPix 1.3.1</title>
+            <pubDate>Thu, 17 Dec 2026 12:33:44 +0000</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
 <ul>
 <li>Bug fixes release.</li>
 </ul>
             ]]></description>
-            <enclosure url="https://github.com/halebop17/blickpix-viewer/releases/download/v1.3.0/BlickPix-1.3.0.dmg" type="application/octet-stream" sparkle:edSignature="eTj8LNYe4O885+YFy/tVQdGXBwjIPHgFU8/WRGj7iAWsVELOAGGycLbFUDkjZk9sqLOVO6GouDoLtrnQLGCsDQ==" length="9454727"/>
+            <enclosure url="https://github.com/halebop17/blickpix-viewer/releases/download/v1.3.1/BlickPix-1.3.1.dmg" type="application/octet-stream" sparkle:edSignature="oyz8sGf39gtxVlcHxII4qoOovtYUAGbtvWmWwOGgaE1RsJVSmzrrpKdf3qIBTfJIkA33Zuo5MJ/5zCFox8NoBg==" length="9456263"/>
         </item>
     </channel>
 </rss>
